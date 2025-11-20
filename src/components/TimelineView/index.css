@@ -1,0 +1,10 @@
+/* Write your CSS here */
+.mainBg {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.chronoDiv {
+  width: 90vw;
+}
